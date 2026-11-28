@@ -4,7 +4,9 @@
   "401910046": [
    "sniper"
   ],
-  "401910047": [],
+  "401910047": [
+   "sniper"
+  ],
   "401910048": [],
   "401910049": [],
   "401910050": []
@@ -113,6 +115,16 @@
    "label": "Washington Wizards +6.0",
    "line": 6.0,
    "odds": 1.91,
+   "status": "pending",
+   "date": "20261128"
+  },
+  "401910047": {
+   "type": "SPREAD",
+   "side": "away",
+   "team": "Brooklyn Nets",
+   "label": "Brooklyn Nets +7.0",
+   "line": 7.0,
+   "odds": 1.92,
    "status": "pending",
    "date": "20261128"
   }
