@@ -147,8 +147,10 @@
    "label": "Game Over 230.5",
    "line": 230.5,
    "odds": 1.91,
-   "status": "pending",
-   "date": "20261128"
+   "status": "LOSS",
+   "date": "20261128",
+   "pnl": -1.0,
+   "final": "Chicago Bulls 108–107 Indiana Pacers"
   },
   "401910049": {
    "type": "ML",
@@ -157,8 +159,10 @@
    "label": "Oklahoma City Thunder ML",
    "line": 0.0,
    "odds": 1.15,
-   "status": "pending",
-   "date": "20261128"
+   "status": "LOSS",
+   "date": "20261128",
+   "pnl": -1.0,
+   "final": "Milwaukee Bucks 119–111 Oklahoma City Thunder"
   },
   "401910050": {
    "type": "TOTAL",
@@ -167,15 +171,17 @@
    "label": "Game Over 221.0",
    "line": 221.0,
    "odds": 1.91,
-   "status": "pending",
-   "date": "20261128"
+   "status": "WIN",
+   "date": "20261128",
+   "pnl": 0.91,
+   "final": "Houston Rockets 131–93 Philadelphia 76ers"
   }
  },
  "stats": {
-  "w": 5,
-  "l": 5,
+  "w": 6,
+  "l": 7,
   "p": 0,
-  "units": -0.46
+  "units": -1.55
  },
  "odds_cache": [
   {
