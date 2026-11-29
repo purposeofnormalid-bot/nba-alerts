@@ -10,10 +10,18 @@
   "401910053": [
    "sniper"
   ],
-  "401910055": [],
-  "401910056": [],
-  "401910057": [],
-  "401910058": [],
+  "401910055": [
+   "sniper"
+  ],
+  "401910056": [
+   "sniper"
+  ],
+  "401910057": [
+   "sniper"
+  ],
+  "401910058": [
+   "sniper"
+  ],
   "401910059": [],
   "401910060": []
  },
@@ -191,6 +199,46 @@
    "label": "Game Over 222.0",
    "line": 222.0,
    "odds": 1.91,
+   "status": "pending",
+   "date": "20261129"
+  },
+  "401910055": {
+   "type": "SPREAD",
+   "side": "home",
+   "team": "Detroit Pistons",
+   "label": "Detroit Pistons -4.0",
+   "line": -4.0,
+   "odds": 1.91,
+   "status": "pending",
+   "date": "20261129"
+  },
+  "401910056": {
+   "type": "TOTAL",
+   "side": "under",
+   "team": "Under",
+   "label": "Game Under 218.0",
+   "line": 218.0,
+   "odds": 1.93,
+   "status": "pending",
+   "date": "20261129"
+  },
+  "401910057": {
+   "type": "SPREAD",
+   "side": "home",
+   "team": "Toronto Raptors",
+   "label": "Toronto Raptors +2.5",
+   "line": 2.5,
+   "odds": 1.89,
+   "status": "pending",
+   "date": "20261129"
+  },
+  "401910058": {
+   "type": "TOTAL",
+   "side": "over",
+   "team": "Over",
+   "label": "Game Over 229.0",
+   "line": 229.0,
+   "odds": 1.89,
    "status": "pending",
    "date": "20261129"
   }
