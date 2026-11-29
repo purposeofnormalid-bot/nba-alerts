@@ -5607,38 +5607,38 @@
  "odds_ts": "2026-11-29T02:51:03.418905+00:00",
  "ratings_cache": {
   "Milwaukee Bucks": {
-   "pf": 108.5,
-   "pa": 119.85,
-   "w": 2,
+   "pf": 109.0,
+   "pa": 119.43,
+   "w": 3,
    "l": 18
   },
-  "Brooklyn Nets": {
-   "pf": 110.17,
-   "pa": 119.17,
+  "Charlotte Hornets": {
+   "pf": 101.72,
+   "pa": 111.06,
    "w": 4,
    "l": 14
   },
-  "Charlotte Hornets": {
-   "pf": 100.88,
-   "pa": 110.65,
-   "w": 4,
-   "l": 13
+  "Brooklyn Nets": {
+   "pf": 110.58,
+   "pa": 119.0,
+   "w": 5,
+   "l": 14
   },
   "Indiana Pacers": {
-   "pf": 111.05,
-   "pa": 115.47,
+   "pf": 110.85,
+   "pa": 115.1,
    "w": 6,
+   "l": 14
+  },
+  "Washington Wizards": {
+   "pf": 109.65,
+   "pa": 116.2,
+   "w": 7,
    "l": 13
   },
   "Chicago Bulls": {
-   "pf": 116.39,
-   "pa": 122.56,
-   "w": 6,
-   "l": 12
-  },
-  "Washington Wizards": {
-   "pf": 110.63,
-   "pa": 116.21,
+   "pf": 115.95,
+   "pa": 121.74,
    "w": 7,
    "l": 12
   },
@@ -5649,9 +5649,9 @@
    "l": 11
   },
   "Orlando Magic": {
-   "pf": 107.41,
-   "pa": 112.35,
-   "w": 7,
+   "pf": 107.89,
+   "pa": 111.17,
+   "w": 8,
    "l": 10
   },
   "Cleveland Cavaliers": {
@@ -5691,10 +5691,10 @@
    "l": 6
   },
   "Philadelphia 76ers": {
-   "pf": 114.85,
-   "pa": 111.65,
+   "pf": 113.81,
+   "pa": 112.57,
    "w": 16,
-   "l": 4
+   "l": 5
   },
   "Utah Jazz": {
    "pf": 107.8,
@@ -5720,16 +5720,16 @@
    "w": 6,
    "l": 14
   },
+  "Oklahoma City Thunder": {
+   "pf": 112.9,
+   "pa": 110.8,
+   "w": 10,
+   "l": 10
+  },
   "Phoenix Suns": {
    "pf": 113.56,
    "pa": 114.94,
    "w": 9,
-   "l": 9
-  },
-  "Oklahoma City Thunder": {
-   "pf": 113.0,
-   "pa": 110.37,
-   "w": 10,
    "l": 9
   },
   "Golden State Warriors": {
@@ -5763,9 +5763,9 @@
    "l": 6
   },
   "Houston Rockets": {
-   "pf": 118.0,
-   "pa": 109.89,
-   "w": 14,
+   "pf": 118.65,
+   "pa": 109.05,
+   "w": 15,
    "l": 5
   },
   "Memphis Grizzlies": {
@@ -5787,7 +5787,7 @@
    "l": 4
   }
  },
- "ratings_ts": "2026-11-28T19:03:32.769776+00:00",
+ "ratings_ts": "2026-11-29T08:10:09.097478+00:00",
  "radar_date": "20261129",
  "scorecard_date": null,
  "arb_sent": {}
