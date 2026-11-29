@@ -135,8 +135,10 @@
    "label": "Brooklyn Nets +7.0",
    "line": 7.0,
    "odds": 1.92,
-   "status": "pending",
-   "date": "20261128"
+   "status": "WIN",
+   "date": "20261128",
+   "pnl": 0.92,
+   "final": "Charlotte Hornets 116–118 Brooklyn Nets"
   },
   "401910048": {
    "type": "TOTAL",
@@ -170,10 +172,10 @@
   }
  },
  "stats": {
-  "w": 4,
+  "w": 5,
   "l": 5,
   "p": 0,
-  "units": -1.38
+  "units": -0.46
  },
  "odds_cache": [
   {
