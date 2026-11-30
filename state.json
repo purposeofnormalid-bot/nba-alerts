@@ -2388,51 +2388,51 @@
    "l": 12
   },
   "Toronto Raptors": {
-   "pf": 112.22,
-   "pa": 111.0,
-   "w": 7,
+   "pf": 112.53,
+   "pa": 110.68,
+   "w": 8,
+   "l": 11
+  },
+  "Cleveland Cavaliers": {
+   "pf": 117.45,
+   "pa": 117.35,
+   "w": 9,
    "l": 11
   },
   "Orlando Magic": {
    "pf": 107.89,
-   "pa": 111.17,
-   "w": 8,
-   "l": 10
-  },
-  "Cleveland Cavaliers": {
-   "pf": 117.37,
-   "pa": 117.0,
+   "pa": 110.63,
    "w": 9,
    "l": 10
   },
-  "Miami Heat": {
-   "pf": 119.06,
-   "pa": 118.17,
-   "w": 11,
-   "l": 7
-  },
   "Boston Celtics": {
-   "pf": 110.95,
-   "pa": 102.05,
+   "pf": 110.65,
+   "pa": 103.25,
+   "w": 12,
+   "l": 8
+  },
+  "New York Knicks": {
+   "pf": 109.3,
+   "pa": 104.85,
+   "w": 12,
+   "l": 8
+  },
+  "Detroit Pistons": {
+   "pf": 112.21,
+   "pa": 106.79,
    "w": 12,
    "l": 7
   },
-  "New York Knicks": {
-   "pf": 109.37,
-   "pa": 103.42,
+  "Miami Heat": {
+   "pf": 119.32,
+   "pa": 118.21,
    "w": 12,
    "l": 7
   },
   "Atlanta Hawks": {
-   "pf": 115.06,
-   "pa": 112.06,
-   "w": 12,
-   "l": 6
-  },
-  "Detroit Pistons": {
-   "pf": 112.83,
-   "pa": 106.72,
-   "w": 12,
+   "pf": 115.95,
+   "pa": 111.84,
+   "w": 13,
    "l": 6
   },
   "Philadelphia 76ers": {
@@ -2441,29 +2441,35 @@
    "w": 16,
    "l": 5
   },
-  "Utah Jazz": {
-   "pf": 107.8,
-   "pa": 115.6,
-   "w": 3,
+  "Sacramento Kings": {
+   "pf": 106.53,
+   "pa": 119.68,
+   "w": 2,
    "l": 17
   },
-  "Sacramento Kings": {
-   "pf": 107.0,
-   "pa": 119.89,
-   "w": 2,
-   "l": 16
+  "Utah Jazz": {
+   "pf": 108.0,
+   "pa": 115.1,
+   "w": 4,
+   "l": 17
   },
   "LA Clippers": {
-   "pf": 109.56,
-   "pa": 116.67,
+   "pf": 109.21,
+   "pa": 116.05,
    "w": 4,
-   "l": 14
+   "l": 15
   },
   "New Orleans Pelicans": {
-   "pf": 114.05,
-   "pa": 121.6,
+   "pf": 113.81,
+   "pa": 121.14,
    "w": 6,
-   "l": 14
+   "l": 15
+  },
+  "Phoenix Suns": {
+   "pf": 113.11,
+   "pa": 114.79,
+   "w": 9,
+   "l": 10
   },
   "Oklahoma City Thunder": {
    "pf": 112.9,
@@ -2471,23 +2477,17 @@
    "w": 10,
    "l": 10
   },
-  "Phoenix Suns": {
-   "pf": 113.56,
-   "pa": 114.94,
-   "w": 9,
-   "l": 9
-  },
   "Golden State Warriors": {
-   "pf": 111.26,
-   "pa": 112.16,
-   "w": 10,
+   "pf": 110.95,
+   "pa": 111.7,
+   "w": 11,
    "l": 9
   },
   "Denver Nuggets": {
-   "pf": 116.24,
-   "pa": 115.0,
+   "pf": 115.61,
+   "pa": 115.17,
    "w": 11,
-   "l": 6
+   "l": 7
   },
   "Dallas Mavericks": {
    "pf": 112.84,
@@ -2496,15 +2496,21 @@
    "l": 7
   },
   "Portland Trail Blazers": {
-   "pf": 116.74,
-   "pa": 109.53,
-   "w": 13,
+   "pf": 116.5,
+   "pa": 109.5,
+   "w": 14,
    "l": 6
   },
   "Minnesota Timberwolves": {
-   "pf": 115.85,
-   "pa": 106.2,
-   "w": 14,
+   "pf": 115.86,
+   "pa": 105.81,
+   "w": 15,
+   "l": 6
+  },
+  "Memphis Grizzlies": {
+   "pf": 118.57,
+   "pa": 110.24,
+   "w": 15,
    "l": 6
   },
   "Houston Rockets": {
@@ -2513,26 +2519,20 @@
    "w": 15,
    "l": 5
   },
-  "Memphis Grizzlies": {
-   "pf": 119.75,
-   "pa": 110.6,
-   "w": 15,
-   "l": 5
-  },
   "Los Angeles Lakers": {
-   "pf": 118.16,
-   "pa": 112.0,
-   "w": 15,
+   "pf": 117.4,
+   "pa": 111.15,
+   "w": 16,
    "l": 4
   },
   "San Antonio Spurs": {
-   "pf": 116.35,
-   "pa": 105.5,
-   "w": 16,
+   "pf": 116.81,
+   "pa": 105.48,
+   "w": 17,
    "l": 4
   }
  },
- "ratings_ts": "2026-11-29T20:58:33.553645+00:00",
+ "ratings_ts": "2026-11-30T09:52:21.292061+00:00",
  "radar_date": "20261130",
  "scorecard_date": null,
  "arb_sent": {}
