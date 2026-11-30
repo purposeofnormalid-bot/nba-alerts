@@ -4,7 +4,9 @@
   "401910061": [],
   "401910062": [],
   "401910063": [],
-  "401910064": [],
+  "401910064": [
+   "sniper"
+  ],
   "401910065": [],
   "401910066": [],
   "401910067": []
@@ -249,6 +251,16 @@
    "date": "20261129",
    "pnl": 0.9,
    "final": "Sacramento Kings 98–116 Minnesota Timberwolves"
+  },
+  "401910064": {
+   "type": "TOTAL",
+   "side": "over",
+   "team": "Over",
+   "label": "Game Over 221.5",
+   "line": 221.5,
+   "odds": 1.93,
+   "status": "pending",
+   "date": "20261130"
   }
  },
  "stats": {
