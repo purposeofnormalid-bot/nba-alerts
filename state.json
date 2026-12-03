@@ -1,29 +1,9 @@
 {
  "v": 1,
  "sent": {
-  "401910076": [],
-  "401910077": [],
-  "401910078": [],
-  "401910079": [
-   "sniper"
-  ],
-  "401910080": [
-   "sniper"
-  ],
-  "401910081": [
-   "sniper"
-  ],
-  "401910082": [
-   "sniper"
-  ],
-  "401910085": [
-   "sniper"
-  ],
-  "401910088": [
-   "sniper"
-  ],
-  "401910083": [],
-  "401910084": []
+  "401910086": [],
+  "401910087": [],
+  "401910089": []
  },
  "paper_picks": {
   "401909326": {
@@ -297,8 +277,10 @@
    "label": "Dallas Mavericks ML",
    "line": 0.0,
    "odds": 1.89,
-   "status": "pending",
-   "date": "20261202"
+   "status": "LOSS",
+   "date": "20261202",
+   "pnl": -1.0,
+   "final": "Dallas Mavericks 96–104 Orlando Magic"
   },
   "401910080": {
    "type": "ML",
@@ -307,8 +289,10 @@
    "label": "New York Knicks ML",
    "line": 0.0,
    "odds": 1.49,
-   "status": "pending",
-   "date": "20261202"
+   "status": "LOSS",
+   "date": "20261202",
+   "pnl": -1.0,
+   "final": "Milwaukee Bucks 114–103 New York Knicks"
   },
   "401910081": {
    "type": "TOTAL",
@@ -317,8 +301,10 @@
    "label": "Game Over 230.5",
    "line": 230.5,
    "odds": 1.91,
-   "status": "pending",
-   "date": "20261202"
+   "status": "WIN",
+   "date": "20261202",
+   "pnl": 0.91,
+   "final": "New Orleans Pelicans 123–129 Los Angeles Lakers"
   },
   "401910082": {
    "type": "TOTAL",
@@ -327,8 +313,10 @@
    "label": "Game Over 223.5",
    "line": 223.5,
    "odds": 1.92,
-   "status": "pending",
-   "date": "20261202"
+   "status": "WIN",
+   "date": "20261202",
+   "pnl": 0.92,
+   "final": "Oklahoma City Thunder 111–119 Brooklyn Nets"
   },
   "401910085": {
    "type": "TOTAL",
@@ -337,8 +325,10 @@
    "label": "Game Under 227.5",
    "line": 227.5,
    "odds": 1.91,
-   "status": "pending",
-   "date": "20261202"
+   "status": "LOSS",
+   "date": "20261202",
+   "pnl": -1.0,
+   "final": "Atlanta Hawks 119–127 Indiana Pacers"
   },
   "401910088": {
    "type": "TOTAL",
@@ -347,15 +337,17 @@
    "label": "Game Over 213.0",
    "line": 213.0,
    "odds": 1.92,
-   "status": "pending",
-   "date": "20261202"
+   "status": "WIN",
+   "date": "20261202",
+   "pnl": 0.92,
+   "final": "San Antonio Spurs 120–109 Toronto Raptors"
   }
  },
  "stats": {
-  "w": 10,
-  "l": 12,
+  "w": 13,
+  "l": 15,
   "p": 0,
-  "units": -2.95
+  "units": -3.2
  },
  "odds_cache": [
   {
@@ -4682,28 +4674,22 @@
  "odds_ts": "2026-12-03T03:16:57.795069+00:00",
  "ratings_cache": {
   "Milwaukee Bucks": {
-   "pf": 110.05,
-   "pa": 119.68,
-   "w": 4,
+   "pf": 110.22,
+   "pa": 118.96,
+   "w": 5,
    "l": 18
   },
-  "Brooklyn Nets": {
-   "pf": 110.1,
-   "pa": 118.5,
+  "Charlotte Hornets": {
+   "pf": 102.25,
+   "pa": 110.35,
    "w": 5,
    "l": 15
   },
-  "Charlotte Hornets": {
-   "pf": 102.42,
-   "pa": 110.63,
-   "w": 5,
-   "l": 14
-  },
-  "Indiana Pacers": {
-   "pf": 111.48,
-   "pa": 114.71,
-   "w": 7,
-   "l": 14
+  "Brooklyn Nets": {
+   "pf": 110.52,
+   "pa": 118.14,
+   "w": 6,
+   "l": 15
   },
   "Washington Wizards": {
    "pf": 109.33,
@@ -4711,11 +4697,17 @@
    "w": 7,
    "l": 14
   },
-  "Toronto Raptors": {
-   "pf": 112.6,
-   "pa": 111.1,
+  "Indiana Pacers": {
+   "pf": 112.18,
+   "pa": 114.91,
    "w": 8,
-   "l": 12
+   "l": 14
+  },
+  "Toronto Raptors": {
+   "pf": 112.43,
+   "pa": 111.52,
+   "w": 8,
+   "l": 13
   },
   "Chicago Bulls": {
    "pf": 116.3,
@@ -4730,20 +4722,20 @@
    "l": 12
   },
   "Orlando Magic": {
-   "pf": 107.89,
-   "pa": 110.63,
-   "w": 9,
+   "pf": 107.7,
+   "pa": 109.9,
+   "w": 10,
    "l": 10
   },
   "New York Knicks": {
-   "pf": 109.67,
-   "pa": 105.71,
+   "pf": 109.36,
+   "pa": 106.09,
    "w": 12,
-   "l": 9
+   "l": 10
   },
-  "Boston Celtics": {
-   "pf": 111.33,
-   "pa": 103.14,
+  "Atlanta Hawks": {
+   "pf": 115.33,
+   "pa": 112.24,
    "w": 13,
    "l": 8
   },
@@ -4753,29 +4745,29 @@
    "w": 13,
    "l": 7
   },
-  "Detroit Pistons": {
-   "pf": 112.2,
-   "pa": 106.4,
-   "w": 13,
-   "l": 7
+  "Boston Celtics": {
+   "pf": 111.05,
+   "pa": 102.95,
+   "w": 14,
+   "l": 8
   },
-  "Atlanta Hawks": {
-   "pf": 115.15,
-   "pa": 111.5,
-   "w": 13,
+  "Detroit Pistons": {
+   "pf": 111.48,
+   "pa": 105.57,
+   "w": 14,
    "l": 7
   },
   "Philadelphia 76ers": {
-   "pf": 113.32,
-   "pa": 111.86,
-   "w": 17,
+   "pf": 113.57,
+   "pa": 111.48,
+   "w": 18,
    "l": 5
   },
   "Sacramento Kings": {
-   "pf": 106.45,
-   "pa": 119.35,
+   "pf": 106.19,
+   "pa": 119.19,
    "w": 2,
-   "l": 18
+   "l": 19
   },
   "Utah Jazz": {
    "pf": 108.27,
@@ -4790,22 +4782,22 @@
    "l": 15
   },
   "New Orleans Pelicans": {
-   "pf": 113.77,
-   "pa": 120.41,
+   "pf": 114.17,
+   "pa": 120.78,
    "w": 7,
-   "l": 15
+   "l": 16
   },
   "Phoenix Suns": {
-   "pf": 112.15,
-   "pa": 114.25,
-   "w": 9,
+   "pf": 112.33,
+   "pa": 113.62,
+   "w": 10,
    "l": 11
   },
   "Oklahoma City Thunder": {
-   "pf": 112.71,
-   "pa": 110.33,
+   "pf": 112.64,
+   "pa": 110.73,
    "w": 11,
-   "l": 10
+   "l": 11
   },
   "Golden State Warriors": {
    "pf": 110.9,
@@ -4814,16 +4806,16 @@
    "l": 10
   },
   "Denver Nuggets": {
-   "pf": 114.74,
-   "pa": 115.0,
+   "pf": 114.15,
+   "pa": 115.2,
    "w": 11,
-   "l": 8
+   "l": 9
   },
   "Dallas Mavericks": {
-   "pf": 112.25,
-   "pa": 112.35,
+   "pf": 111.48,
+   "pa": 111.95,
    "w": 12,
-   "l": 8
+   "l": 9
   },
   "Portland Trail Blazers": {
    "pf": 115.9,
@@ -4832,10 +4824,10 @@
    "l": 7
   },
   "Memphis Grizzlies": {
-   "pf": 117.59,
-   "pa": 109.91,
+   "pf": 116.35,
+   "pa": 109.35,
    "w": 15,
-   "l": 7
+   "l": 8
   },
   "Minnesota Timberwolves": {
    "pf": 115.73,
@@ -4843,32 +4835,27 @@
    "w": 16,
    "l": 6
   },
-  "Los Angeles Lakers": {
-   "pf": 116.81,
-   "pa": 111.1,
-   "w": 16,
-   "l": 5
-  },
   "Houston Rockets": {
    "pf": 118.27,
    "pa": 109.09,
    "w": 17,
    "l": 5
   },
-  "San Antonio Spurs": {
-   "pf": 117.18,
-   "pa": 106.68,
+  "Los Angeles Lakers": {
+   "pf": 117.36,
+   "pa": 111.64,
    "w": 17,
+   "l": 5
+  },
+  "San Antonio Spurs": {
+   "pf": 117.3,
+   "pa": 106.78,
+   "w": 18,
    "l": 5
   }
  },
- "ratings_ts": "2026-12-02T16:55:47.248745+00:00",
- "radar_date": "20261202",
+ "ratings_ts": "2026-12-03T05:48:59.704348+00:00",
+ "radar_date": "20261203",
  "scorecard_date": null,
- "arb_sent": {
-  "401910076": "2026-12-03T00:39:53.513585+00:00",
-  "401910079": "2026-12-03T03:16:57.795069+00:00",
-  "401910081": "2026-12-03T03:16:57.795069+00:00",
-  "401910088": "2026-12-03T03:16:57.795069+00:00"
- }
+ "arb_sent": {}
 }
