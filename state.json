@@ -2363,10 +2363,10 @@
    "l": 15
   },
   "Washington Wizards": {
-   "pf": 109.33,
-   "pa": 116.14,
+   "pf": 109.86,
+   "pa": 116.55,
    "w": 7,
-   "l": 14
+   "l": 15
   },
   "Indiana Pacers": {
    "pf": 112.18,
@@ -2381,15 +2381,15 @@
    "l": 13
   },
   "Chicago Bulls": {
-   "pf": 116.3,
-   "pa": 121.5,
+   "pf": 115.71,
+   "pa": 121.24,
    "w": 8,
-   "l": 12
+   "l": 13
   },
   "Cleveland Cavaliers": {
-   "pf": 116.95,
-   "pa": 117.67,
-   "w": 9,
+   "pf": 116.91,
+   "pa": 117.05,
+   "w": 10,
    "l": 12
   },
   "Orlando Magic": {
@@ -2410,17 +2410,17 @@
    "w": 13,
    "l": 8
   },
-  "Miami Heat": {
-   "pf": 118.6,
-   "pa": 117.3,
-   "w": 13,
-   "l": 7
-  },
   "Boston Celtics": {
    "pf": 111.05,
    "pa": 102.95,
    "w": 14,
    "l": 8
+  },
+  "Miami Heat": {
+   "pf": 118.9,
+   "pa": 117.48,
+   "w": 14,
+   "l": 7
   },
   "Detroit Pistons": {
    "pf": 111.48,
@@ -2441,10 +2441,10 @@
    "l": 19
   },
   "Utah Jazz": {
-   "pf": 108.27,
-   "pa": 114.86,
+   "pf": 108.3,
+   "pa": 115.0,
    "w": 5,
-   "l": 17
+   "l": 18
   },
   "LA Clippers": {
    "pf": 109.57,
@@ -2488,17 +2488,17 @@
    "w": 12,
    "l": 9
   },
-  "Portland Trail Blazers": {
-   "pf": 115.9,
-   "pa": 109.67,
-   "w": 14,
-   "l": 7
-  },
   "Memphis Grizzlies": {
    "pf": 116.35,
    "pa": 109.35,
    "w": 15,
    "l": 8
+  },
+  "Portland Trail Blazers": {
+   "pf": 116.0,
+   "pa": 109.64,
+   "w": 15,
+   "l": 7
   },
   "Minnesota Timberwolves": {
    "pf": 116.09,
@@ -2525,7 +2525,7 @@
    "l": 5
   }
  },
- "ratings_ts": "2026-12-03T17:53:28.276923+00:00",
+ "ratings_ts": "2026-12-04T07:00:59.048149+00:00",
  "radar_date": "20261204",
  "scorecard_date": null,
  "arb_sent": {}
