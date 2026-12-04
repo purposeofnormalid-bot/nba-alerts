@@ -1,7 +1,9 @@
 {
  "v": 1,
  "sent": {
-  "401909450": [],
+  "401909450": [
+   "sniper"
+  ],
   "401909451": []
  },
  "paper_picks": {
@@ -340,6 +342,16 @@
    "date": "20261202",
    "pnl": 0.92,
    "final": "San Antonio Spurs 120–109 Toronto Raptors"
+  },
+  "401909450": {
+   "type": "SPREAD",
+   "side": "home",
+   "team": "Atlanta Hawks",
+   "label": "Atlanta Hawks +1.0",
+   "line": 1.0,
+   "odds": 1.89,
+   "status": "pending",
+   "date": "20261204"
   }
  },
  "stats": {
