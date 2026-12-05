@@ -350,15 +350,17 @@
    "label": "Atlanta Hawks +1.0",
    "line": 1.0,
    "odds": 1.89,
-   "status": "pending",
-   "date": "20261204"
+   "status": "WIN",
+   "date": "20261204",
+   "pnl": 0.89,
+   "final": "Atlanta Hawks 107–98 Philadelphia 76ers"
   }
  },
  "stats": {
-  "w": 13,
+  "w": 14,
   "l": 15,
   "p": 0,
-  "units": -3.2
+  "units": -2.31
  },
  "odds_cache": [
   {
